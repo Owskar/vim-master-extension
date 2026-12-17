@@ -2,7 +2,16 @@
 
 **Learn Vim step by step** — from baby steps to advanced mastery, with interactive lessons, live practice files, and games. All inside VS Code.
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/Owskar.vimquest?label=VS%20Code%20Marketplace&color=0e75b6)](https://marketplace.visualstudio.com/items?itemName=Owskar.vimquest)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/Owskar.vimquest)](https://marketplace.visualstudio.com/items?itemName=Owskar.vimquest)
+[![CI](https://github.com/Owskar/vim-master-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/Owskar/vim-master-extension/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](https://opensource.org/licenses/MIT)
+
+## 📦 Install
+
+- **From VS Code:** open the Extensions view (`Ctrl+Shift+X`), search for **VimQuest**, click **Install**.
+- **From the command line:** `code --install-extension Owskar.vimquest`
+- **From the web:** [VimQuest on the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Owskar.vimquest)
 
 ## ✨ Features
 
@@ -90,3 +99,16 @@
 ## 📄 License
 
 [MIT License](LICENSE) — © 2026 Owskar Ganbawale
+
+## 🛠️ Development
+
+```bash
+git clone https://github.com/Owskar/vim-master-extension.git
+cd vim-master-extension
+npm install
+npm test          # 38 unit tests (node --test)
+npm run lint      # ESLint
+npm run package   # builds vimquest-<version>.vsix
+```
+
+Press `F5` in VS Code to launch an Extension Development Host with VimQuest loaded. Every push runs lint, tests and packaging in GitHub Actions.
